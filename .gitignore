@@ -1,0 +1,33 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Generated files
+*.pdb
+*.cache
+*.manifest
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Local .NET CLI data
+.dotnet/
+
+# Local archives
+*.rar
+
+# Optional: ignore local database if you do not want to version it
+Teste.accdb
